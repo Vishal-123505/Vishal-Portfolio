@@ -1,0 +1,466 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head><meta charset="utf-8"><link rel="icon" type="image/png" href="assets/favicon.png"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary": "#ffffff",
+                      "surface-tint": "#286c00",
+                      "surface-dim": "#dadada",
+                      "on-secondary-fixed": "#1c1b1b",
+                      "surface-variant": "#e2e2e2",
+                      "on-surface-variant": "#41493a",
+                      "on-tertiary": "#ffffff",
+                      "surface-container": "#eeeeee",
+                      "surface": "#f9f9f9",
+                      "error": "#ba1a1a",
+                      "surface-bright": "#f9f9f9",
+                      "outline": "#717a68",
+                      "background": "#f9f9f9",
+                      "outline-variant": "#c0cab5",
+                      "inverse-primary": "#89db60",
+                      "on-surface": "#1a1c1c",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#7b284c",
+                      "secondary-fixed": "#e5e2e1",
+                      "secondary-container": "#e5e2e1",
+                      "tertiary-fixed-dim": "#ffb0ca",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-fixed": "#3e001f",
+                      "tertiary-container": "#ff94bb",
+                      "inverse-surface": "#2f3131",
+                      "on-secondary": "#ffffff",
+                      "on-background": "#1a1c1c",
+                      "secondary-fixed-dim": "#c8c6c5",
+                      "primary-fixed-dim": "#89db60",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-container": "#1c5100",
+                      "secondary": "#5f5e5e",
+                      "on-primary-fixed-variant": "#1c5200",
+                      "primary": "#286c00",
+                      "surface-container-low": "#f3f3f4",
+                      "on-secondary-container": "#656464",
+                      "on-secondary-fixed-variant": "#474646",
+                      "inverse-on-surface": "#f0f1f1",
+                      "on-tertiary-container": "#7a284c",
+                      "tertiary": "#984064",
+                      "surface-container-highest": "#e2e2e2",
+                      "primary-container": "#78c850",
+                      "on-error": "#ffffff",
+                      "primary-fixed": "#a4f879",
+                      "surface-container-high": "#e8e8e8",
+                      "on-primary-fixed": "#072100"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1440px",
+                      "unit": "8px",
+                      "section-gap": "160px",
+                      "margin-mobile": "24px",
+                      "margin-desktop": "64px",
+                      "gutter": "32px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "display-xl": ["Inter"],
+                      "display-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["36px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "display-xl": ["120px", {"lineHeight": "110px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                      "display-lg": ["80px", {"lineHeight": "84px", "letterSpacing": "-0.03em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+      }catch(_e){}</script></head><body class="antialiased overflow-x-hidden min-h-screen bg-surface">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-sm"><div class="max-w-7xl mx-auto px-gutter h-20 flex items-center"><a href="index.html" class="flex items-center gap-2 text-on-surface hover:text-primary transition-all duration-300 group"><span class="material-symbols-outlined text-2xl transition-transform group-hover:-translate-x-1" data-original-icon="arrow_back">arrow_back</span><span class="font-label-caps text-label-caps uppercase tracking-widest">Back</span></a></div>
+</nav>
+<main class="mt-24 min-h-screen h-auto">
+<!-- 1. Hero Section -->
+<section class="max-w-7xl mx-auto px-gutter py-section-gap flex flex-col md:flex-row items-center gap-12 pt-24 pb-24">
+<div class="md:w-1/2 space-y-8 transition-all duration-1000 opacity-100 translate-y-0">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg leading-tight">Smart AI Ingredient Analyzer</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-lg">Designing a simple and intuitive experience for understanding food ingredients.</p>
+<div class="grid grid-cols-2 gap-4 mt-12 mt-16">
+<div class="p-6 bg-surface-container-lowest rounded-[24px] premium-shadow">
+<p class="font-label-caps text-label-caps text-secondary mb-1">ROLE</p>
+<p class="font-body-md text-body-md font-bold">UI/UX Designer</p>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-[24px] premium-shadow">
+<p class="font-label-caps text-label-caps text-secondary mb-1">TOOLS</p>
+<p class="font-body-md text-body-md font-bold">Figma</p>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-[24px] premium-shadow">
+<p class="font-label-caps text-label-caps text-secondary mb-1">TYPE</p>
+<p class="font-body-md text-body-md font-bold">Mobile Application</p>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 relative transition-all duration-1000 opacity-100 translate-y-0">
+<div class="absolute -top-20 -right-20 w-80 h-80 bg-primary/5 rounded-full blur-3xl -z-10"></div>
+<img alt="Hero Mockup" class="w-full max-w-md mx-auto transform hover:scale-105 transition-transform duration-700 drop-shadow-2xl rounded-[40px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9-xyypXzzFW-bV83ItrEohx1whioH7m-3L2c22g5Ni3cPG1Pv-5eO9-gVoS3LQv2ryeIkQjCeipDzl00qwamKyp-c8RigfFOOQSSNTqCX9cE8huw4SyROjESxgXs970A8L9eTIN60vPZx-IcbvRPWyEclcRi3u2Uej44SEXt30yvCRJezXACyIx5zMKhF_AwDXfkvFcs3mTt4TDhZdQdHv3ujjYUQBhsdPUD0LYPnmt6HBLYs42yRQCgYmLaOfeiiEyxbyYxsnkWf">
+</div>
+</section>
+<!-- 2. Project Overview -->
+<section class="bg-surface-container-low py-section-gap py-24" id="overview"><div class="max-w-7xl mx-auto px-gutter transition-all duration-1000 opacity-100 translate-y-0"><div class="mb-16 transition-all duration-1000 opacity-100 translate-y-0"><h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg">Project Overview</h2></div><div class="editorial-grid"><div class="col-span-12 md:col-span-7 flex flex-col justify-center gap-16"><div class="space-y-6"><div class="flex items-center gap-3 text-primary"><span class="material-symbols-outlined">error</span><h3 class="font-body-lg text-body-lg font-bold uppercase tracking-widest">The Problem</h3></div><p class="font-body-lg text-body-lg text-secondary leading-relaxed">Many people find it difficult to understand food ingredient labels because they often contain long lists of unfamiliar names and small text. This makes it harder to make quick and informed decisions while shopping.</p></div><div class="space-y-6"><div class="flex items-center gap-3 text-primary"><span class="material-symbols-outlined">check_circle</span><h3 class="font-body-lg text-body-lg font-bold uppercase tracking-widest">The Goal</h3></div><p class="font-body-lg text-body-lg text-secondary leading-relaxed">The goal of this project was to design a clean and user-friendly mobile interface that presents ingredient information in a simple and organized way. My focus was on improving readability, reducing visual complexity, and creating a smooth user experience.</p></div></div><div class="col-span-12 md:col-span-5 flex items-center justify-center"><div class="relative w-full"><div class="absolute -top-20 -right-10 w-40 h-40 bg-primary/5 rounded-full blur-3xl -z-10"></div></div></div></div></div></section>
+<!-- 3. Design Challenge -->
+<section class="py-section-gap bg-surface py-24">
+  <div class="max-w-7xl mx-auto px-gutter transition-all duration-1000 opacity-100 translate-y-0">
+    <div class="mb-16">
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4">Design Challenge</h2>
+      <p class="font-body-lg text-body-lg text-primary font-medium mb-6">Understanding food ingredients should not feel complicated.</p>
+      <p class="font-body-md text-body-md text-secondary max-w-2xl">Through my design exploration, I identified several common usability challenges:</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+      <div class="bg-surface-container-lowest p-8 rounded-[24px] premium-shadow border-t-4 border-primary p-12">
+        <p class="font-body-md text-body-md font-bold">Ingredient lists are long and difficult to scan.</p>
+      </div>
+      <div class="bg-surface-container-lowest p-8 rounded-[24px] premium-shadow border-t-4 border-primary p-12">
+        <p class="font-body-md text-body-md font-bold">Small packaging text reduces readability.</p>
+      </div>
+      <div class="bg-surface-container-lowest p-8 rounded-[24px] premium-shadow border-t-4 border-primary p-12">
+        <p class="font-body-md text-body-md font-bold">Important information is often hidden within large blocks of text.</p>
+      </div>
+      <div class="bg-surface-container-lowest p-8 rounded-[24px] premium-shadow border-t-4 border-primary p-12">
+        <p class="font-body-md text-body-md font-bold">Users need a faster way to understand whether a product is suitable for them.</p>
+      </div>
+    </div>
+    <div class="max-w-3xl">
+      <p class="font-body-lg text-body-lg text-secondary leading-relaxed">The challenge was to design an interface that makes important information easier to find and understand.</p>
+    </div>
+  </div>
+</section>
+<!-- 4. Design Objectives -->
+<section class="py-section-gap py-24">
+<div class="max-w-7xl mx-auto px-gutter text-center mb-16 transition-all duration-1000 opacity-100 translate-y-0">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4">Design Objectives</h2>
+<p class="text-secondary font-body-md text-body-md">Our northern star principles for this intervention.</p>
+</div>
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-2 lg:grid-cols-3 gap-6 transition-all duration-1000 opacity-100 translate-y-0">
+<!-- Cards for Objectives -->
+<div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow hover:-translate-y-2 transition-transform duration-300 p-12">
+<div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">visibility</span>
+</div>
+<h5 class="font-body-md text-body-md font-bold mb-2">Readability</h5>
+<p class="font-label-caps text-[10px] text-secondary leading-relaxed uppercase">Prioritizing clear typography and high contrast for effortless data consumption.</p>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow hover:-translate-y-2 transition-transform duration-300 p-12">
+<div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">format_list_bulleted</span>
+</div>
+<h5 class="font-body-md text-body-md font-bold mb-2">Hierarchy</h5>
+<p class="font-label-caps text-[10px] text-secondary leading-relaxed uppercase">Using scale and color to guide the eye toward critical health alerts first.</p>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow hover:-translate-y-2 transition-transform duration-300 p-12">
+<div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">explore</span>
+</div>
+<h5 class="font-body-md text-body-md font-bold mb-2">Navigation</h5>
+<p class="font-label-caps text-[10px] text-secondary leading-relaxed uppercase">A thumb-friendly interface designed for one-handed use in grocery aisles.</p>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow hover:-translate-y-2 transition-transform duration-300 p-12">
+<div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">psychology</span>
+</div>
+<h5 class="font-body-md text-body-md font-bold mb-2">Cognitive Load</h5>
+<p class="font-label-caps text-[10px] text-secondary leading-relaxed uppercase">Reducing mental effort by utilizing familiar icons and simplified scores.</p>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow hover:-translate-y-2 transition-transform duration-300 p-12">
+<div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">texture</span>
+</div>
+<h5 class="font-body-md text-body-md font-bold mb-2">Consistency</h5>
+<p class="font-label-caps text-[10px] text-secondary leading-relaxed uppercase">A rigid design system ensuring every screen feels part of one cohesive story.</p>
+</div>
+<div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow hover:-translate-y-2 transition-transform duration-300 p-12">
+<div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">lightbulb</span>
+</div>
+<h5 class="font-body-md text-body-md font-bold mb-2">Intuition</h5>
+<p class="font-label-caps text-[10px] text-secondary leading-relaxed uppercase">Predictable patterns that require zero learning curve for new users.</p>
+</div>
+</div>
+</section>
+<!-- 5. Design Process -->
+<section class="py-section-gap bg-surface-container-low overflow-hidden py-24" id="process">
+<div class="max-w-7xl mx-auto px-gutter mb-16 transition-all duration-1000 opacity-100 translate-y-0">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg">Design Process</h2>
+</div>
+<div class="flex gap-8 px-gutter no-scrollbar overflow-x-auto pb-12 transition-all duration-1000 opacity-100 translate-y-0">
+<!-- Process Steps -->
+<div class="min-w-[320px] flex-shrink-0 bg-surface-container-lowest p-8 rounded-[24px] premium-shadow p-12">
+<p class="text-primary font-bold mb-4">01</p>
+<h6 class="font-body-lg text-body-lg font-bold mb-4">Discovery</h6>
+<p class="text-secondary font-body-md text-body-md mb-8">User interviews and competitive analysis to identify pain points in current nutritional apps.</p>
+<img class="w-full h-40 object-cover rounded-xl bg-surface-variant" data-alt="A clean, minimalist workspace with several printed food labels and user persona sketches pinned to a wall. The lighting is soft and natural, emphasizing a professional design studio environment with muted green and charcoal accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAiS_2HxZXrItQs9DUlOMNqkc1MoQqT_v7btWD7NBjyU0diLH291Ck2y4BdDfyw4RXQMZ12CT-P6TCfMFuiJ1yBapqvYkT8PxCfd8GlEv6tu0XIA-4vXQDlk8qf8a3ywMZ7ptTxsGFbicTtS81yetKJhd3PomdRhsv2S5O48-wqvsxlJY9OVq81vzURXWSBNj8qTyATu2d6Ddxh-ABnXvTC_hud7MCMyxLcRaOHiTh15twKKPhW6qEFBPS4IzvfUCi4dmuFWHULlFI">
+</div>
+<div class="min-w-[320px] flex-shrink-0 bg-surface-container-lowest p-8 rounded-[24px] premium-shadow p-12">
+<p class="text-primary font-bold mb-4">02</p>
+<h6 class="font-body-lg text-body-lg font-bold mb-4">Info Architecture</h6>
+<p class="text-secondary font-body-md text-body-md mb-8">Mapping out the logical flow from barcode scanning to detailed ingredient breakdowns.</p>
+<img class="w-full h-40 object-cover rounded-xl bg-surface-variant" data-alt="A high-contrast sitemap diagram displayed on a digital screen. The layout features clean lines and geometric shapes connecting various app states like 'Home', 'Scan', and 'Result Details'. The aesthetic is technical and precise, following the brand's minimalist charcoal and green palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQFbhaIhepJNf0RngX4f4gV5IoUheIzSczXIjDj7ZNIr4Srq7M4XDHbSvUUV3qsSs6jwVQSXkXza4tQIJTO_umk3_tpxV2R7-Fj4zWfLc-8PHBOdfnvFg_oE6tab6OZE7kKcDU63Hj8fZ-pbfI0ycX82T5tGwDcfsbbLuyUz9lw8Kfxgqkl7Jgit4ZTYjn5E8Geg3YXIK2f7y0ii9mATzcM_h4WlAxaTK9hMnduSBbxjXDg6_eihBGjlCEBBzuxQ4NS70IzV-DjRZu">
+</div>
+<div class="min-w-[320px] flex-shrink-0 bg-surface-container-lowest p-8 rounded-[24px] premium-shadow p-12">
+<p class="text-primary font-bold mb-4">03</p>
+<h6 class="font-body-lg text-body-lg font-bold mb-4">User Flow</h6>
+<p class="text-secondary font-body-md text-body-md mb-8">Creating frictionless paths for primary user goals like 'Check Allergen' and 'History'.</p>
+<img class="w-full h-40 object-cover rounded-xl bg-surface-variant" data-alt="A clean flow diagram showing user interaction paths within a mobile interface. The design uses minimalist boxes and directional arrows on a white background, highlighting a clear journey from initial scan to final decision, reflecting the editorial design style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7ai65XFoi7zzerea8wAMWXW78iU__BZy7i1uv3aUJyusZKp1gtY1WZOssw6gMC-h97c7G4CusU_eZcTskLJoHdLGj0YnvqLDkviuIQDJEvh55NbBlvDtMMyfMdo2dulEkHKScGJ0Ie5Ndii5HzQjRhPseHZO6b7l8r8OlgIGbfngvoW5oJiNfuQzgVfIzOztlRXB5GeUNDbBVm5p06mrbDgL8qGr0hkWDd-RqKsFf-RYu6EjKt3S5xrb0pPVIxcXIhy9pxafRFH4h">
+</div>
+<div class="min-w-[320px] flex-shrink-0 bg-surface-container-lowest p-8 rounded-[24px] premium-shadow p-12">
+<p class="text-primary font-bold mb-4">04</p>
+<h6 class="font-body-lg text-body-lg font-bold mb-4">Wireframes</h6>
+<p class="text-secondary font-body-md text-body-md mb-8">Low-fidelity blueprints to test the balance of content before applying visual styling.</p>
+<img class="w-full h-40 object-cover rounded-xl bg-surface-variant" data-alt="Grid-based wireframes of a mobile app displayed on a white tablet. The interface shows placeholder boxes for text and images, emphasizing the asymmetrical layout and generous whitespace that will define the final UI. The mood is clinical and structural." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYIxVLR8qjB7O9Xa4GYRg8mDzaAWaxX5lUhdTXzCQ6TDjPYweAEwXDyZIyIHeOlHQs3TftO6tA1xCEbVA4PDsLVX7QBDnCMLKXAMzSO8lzZP6X0aJsADatX6MsE-eZ8IiUCReR5gDpQx4MfnDZKdYN6w-bAI1YLvxn0NYm1kEfLS1VJx_S7vD6V7Qfz9LTSmsRjH9ZVI05ut0rKjA6nshqecfHrQqvhclOH_r3aQc2TU8-OvLfgeGGM5kh0ooyRPmvfYHXy7fwh5b9">
+</div>
+<div class="min-w-[320px] flex-shrink-0 bg-surface-container-lowest p-8 rounded-[24px] premium-shadow p-12">
+<p class="text-primary font-bold mb-4">05</p>
+<h6 class="font-body-lg text-body-lg font-bold mb-4">Visual Design</h6>
+<p class="text-secondary font-body-md text-body-md mb-8">Applying the editorial aesthetic, typography, and premium shadow systems.</p>
+<img class="w-full h-40 object-cover rounded-xl bg-surface-variant" data-alt="Close-up of a high-fidelity mobile UI design on a large monitor. The screen displays vibrant green accents and crisp Inter typography on a clean white background. Soft shadows give a sense of depth to the cards, aligning with the project's premium aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfcbJIJwkV8LSx5XUX-QflcNXW63EhhO-Z7sfCNO0NOs9aOm-H8gldqSqXJLvbbNWXJqCCH6mjNzQ_S_HXNUQFad6Sh0RSwZ5uSFYmRXAb3VQnhlfS6Nu7aGeU_mhwdnn9H62S5eedg60HKJ3fQk8aoOULi6eeaXIwf-t6exWu7wpIQTcPoeCsvtntEzpL3QZPtVVg-qZ6nIwvN-9ysWjfmS-pklIwXiAZqTVyX6Kntocesgu9UhJIqppbM25M5Cm7kF7zJD6bE3Z1">
+</div>
+<div class="min-w-[320px] flex-shrink-0 bg-surface-container-lowest p-8 rounded-[24px] premium-shadow p-12">
+<p class="text-primary font-bold mb-4">06</p>
+<h6 class="font-body-lg text-body-lg font-bold mb-4">Prototype</h6>
+<p class="text-secondary font-body-md text-body-md mb-8">Building interactive high-fidelity transitions to validate the experience with users.</p>
+<img class="w-full h-40 object-cover rounded-xl bg-surface-variant" data-alt="A person's hand interacting with a smartphone screen showing a smooth transition between app screens. The focus is on the fluid motion and tactile feel of the UI, set against a blurred studio background that maintains the high-end, modern light-mode look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmkjkmApif0rqfYG3BJVe0xaCD-DqZMUfrpj9oDf_bILapixKUImn3tjsdEWJnEPBVXW3nsUUXiUKQeItfpuW-1f1DS_0MZXQ2GKjz2eAxzvnRx0HjMHTGBEy6F25xepdmYqf2RKf4KTppIp3EdXbtvFQtLTTSHgJdMYyWtusctmU7GpqU3OWKy97WSK7axvCZICKCTYh1qx9-fdwfJgkUuIVDsOdcpqf_xTWNhCwT_oQdLodmr92oLGQWwz02rbtkP9avVZJWHGOl">
+</div>
+</div>
+</section>
+<!-- 6. Design Decisions -->
+<section class="py-section-gap py-24">
+<div class="max-w-7xl mx-auto px-gutter transition-all duration-1000 opacity-100 translate-y-0">
+<div class="editorial-grid">
+<div class="col-span-12 md:col-span-5">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-8 leading-tight">Design Decisions</h2>
+<p class="text-secondary font-body-lg text-body-lg mb-12">Every pixel serves a specific purpose in translating raw data into meaningful human understanding.</p>
+</div>
+<div class="col-span-12 md:col-span-7 space-y-4">
+<div class="p-6 bg-surface-container-lowest rounded-2xl flex items-center gap-6 premium-shadow border-b border-outline-variant/10">
+<span class="font-bold text-primary">01</span>
+<div>
+<h6 class="font-body-md text-body-md font-bold">Hierarchy</h6>
+<p class="text-secondary font-body-sm text-sm">Vital alerts are isolated in large-scale cards to prevent visual crowding.</p>
+</div>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-2xl flex items-center gap-6 premium-shadow border-b border-outline-variant/10">
+<span class="font-bold text-primary">02</span>
+<div>
+<h6 class="font-body-md text-body-md font-bold">Typography</h6>
+<p class="text-secondary font-body-sm text-sm">Inter was chosen for its exceptional legibility and modern character at small scales.</p>
+</div>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-2xl flex items-center gap-6 premium-shadow border-b border-outline-variant/10">
+<span class="font-bold text-primary">03</span>
+<div>
+<h6 class="font-body-md text-body-md font-bold">Navigation</h6>
+<p class="text-secondary font-body-sm text-sm">Bottom-weighted interactive elements ensure ease of use during mobile scanning.</p>
+</div>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-2xl flex items-center gap-6 premium-shadow border-b border-outline-variant/10">
+<span class="font-bold text-primary">04</span>
+<div>
+<h6 class="font-body-md text-body-md font-bold">Components</h6>
+<p class="text-secondary font-body-sm text-sm">24px radius and soft shadows create a tactile, approachable interface feel.</p>
+</div>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-2xl flex items-center gap-6 premium-shadow">
+<span class="font-bold text-primary">05</span>
+<div>
+<h6 class="font-body-md text-body-md font-bold">Color</h6>
+<p class="text-secondary font-body-sm text-sm">A restricted palette using Green only for 'Safe' or 'Success' to avoid alarmist fatigue.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Design System -->
+<section class="py-section-gap bg-surface-container-low py-24" id="design-system">
+  <div class="max-w-7xl mx-auto px-gutter transition-all duration-1000 opacity-100 translate-y-0">
+    <div class="mb-20">
+      <p class="font-label-caps text-label-caps text-primary mb-4 uppercase tracking-widest">Design Handbook</p>
+      <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Design System</h2>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <!-- Left Column: Typography & Colors -->
+      <div class="lg:col-span-4 space-y-16">
+        <!-- Typography -->
+        <div class="space-y-8">
+          <h3 class="font-label-caps text-label-caps text-secondary uppercase">Typography / Inter</h3>
+          <div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow">
+            <p class="text-6xl font-bold text-on-surface mb-4">Aa</p>
+            <p class="text-secondary font-body-md mb-6">Inter is a variable font family crafted for maximum legibility on digital interfaces.</p>
+            <div class="space-y-2">
+              <div class="flex justify-between items-center border-b border-outline-variant/30 pb-2">
+                <span class="text-sm font-bold text-on-surface">Bold 700</span>
+                <span class="text-xs text-secondary">Headline</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-outline-variant/30 pb-2">
+                <span class="text-sm font-medium text-on-surface">Medium 500</span>
+                <span class="text-xs text-secondary">Subtitle</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-sm text-on-surface">Regular 400</span>
+                <span class="text-xs text-secondary">Body Copy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Color Palette -->
+        <div class="space-y-8">
+          <h3 class="font-label-caps text-label-caps text-secondary uppercase">Color Palette</h3>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="space-y-2">
+              <div class="h-20 w-full bg-primary rounded-xl"></div>
+              <p class="text-xs font-bold text-on-surface">Primary</p>
+              <p class="text-[10px] text-secondary">#78C850</p>
+            </div>
+            <div class="space-y-2">
+              <div class="h-20 w-full bg-[#FF9F68] rounded-xl"></div>
+              <p class="text-xs font-bold text-on-surface">Secondary</p>
+              <p class="text-[10px] text-secondary">#FF9F68</p>
+            </div>
+            <div class="space-y-2">
+              <div class="h-20 w-full bg-[#F8F6F2] border border-outline-variant/30 rounded-xl"></div>
+              <p class="text-xs font-bold text-on-surface">Tertiary</p>
+              <p class="text-[10px] text-secondary">#F8F6F2</p>
+            </div>
+            <div class="space-y-2">
+              <div class="h-20 w-full bg-[#1D1D1D] rounded-xl"></div>
+              <p class="text-xs font-bold text-on-surface">Neutral</p>
+              <p class="text-[10px] text-secondary">#1D1D1D</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Right Column: Components & Specs -->
+      <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Buttons & Inputs -->
+        <div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow space-y-6">
+          <h4 class="text-xs font-bold text-secondary uppercase">Buttons &amp; Inputs</h4>
+          <div class="flex flex-wrap gap-4">
+            <button class="bg-primary text-on-primary px-6 py-2 rounded-full font-bold text-sm">Primary</button>
+            <button class="border border-primary text-primary px-6 py-2 rounded-full font-bold text-sm">Secondary</button>
+          </div>
+          <div class="relative">
+            <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-secondary">search</span>
+            <input type="text" placeholder="Search..." class="w-full bg-surface-container-low border border-outline-variant/30 rounded-xl py-3 pl-12 text-sm text-on-surface placeholder-secondary">
+          </div>
+        </div>
+        <!-- System Specs -->
+        <div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow space-y-6 md:col-span-2">
+          <h4 class="text-xs font-bold text-secondary uppercase">System Specs</h4>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-2">
+              <p class="text-on-surface text-sm font-bold">Border Radius</p>
+              <div class="h-12 w-full border border-outline-variant/30 rounded-[24px] flex items-center justify-center text-[10px] text-secondary">24px Radius</div>
+            </div>
+            <div class="space-y-2">
+              <p class="text-on-surface text-sm font-bold">Elevation</p>
+              <div class="h-12 w-full bg-surface-container-low rounded-xl premium-shadow flex items-center justify-center text-[10px] text-secondary">Soft Shadow</div>
+            </div>
+            <div class="space-y-2">
+              <p class="text-on-surface text-sm font-bold">Spacing</p>
+              <div class="flex gap-1 items-end h-12">
+                <div class="w-2 bg-primary/20 h-2"></div>
+                <div class="w-2 bg-primary/40 h-4"></div>
+                <div class="w-2 bg-primary/60 h-8"></div>
+                <div class="w-2 bg-primary h-12"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 8. Reflection -->
+<section class="py-section-gap bg-surface-container-low py-24" id="reflection">
+  <div class="max-w-7xl mx-auto px-gutter transition-all duration-1000 opacity-100 translate-y-0">
+    <div class="editorial-grid">
+      <div class="col-span-12 md:col-span-5">
+        <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-8 leading-tight">Reflection</h2>
+      </div>
+      <div class="col-span-12 md:col-span-7">
+        <div class="p-12 bg-surface-container-lowest rounded-[40px] premium-shadow border border-outline-variant/10">
+          <p class="text-secondary font-body-lg text-body-lg leading-relaxed">
+            If I continue working on this project, I would conduct usability testing to gather feedback from real users and refine the interface based on their behavior. I would also explore accessibility improvements to make the experience more inclusive.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 9. Challenges & Iterations -->
+<section class="bg-surface pb-12 pt-10">
+  <div class="max-w-7xl mx-auto px-gutter transition-all duration-1000 opacity-100 translate-y-0">
+    <div class="editorial-grid mb-16">
+      <div class="col-span-12 md:col-span-5">
+        <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-8 leading-tight">Challenges &amp; Iterations</h2>
+        <p class="text-secondary font-body-lg text-body-lg leading-relaxed">One of the biggest challenges was displaying detailed ingredient information without making the interface feel crowded.</p>
+        <div class="mt-4 text-secondary font-body-md">&nbsp;To solve this, I grouped related information, increased spacing, and used clear typography to improve readability.</div>
+        <div class="mt-2 text-secondary font-body-md">&nbsp;This approach helped create a balanced interface that feels organized and easy to use.</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 10. Key Learnings -->
+<section class="py-section-gap bg-primary text-on-primary py-24">
+<div class="max-w-7xl mx-auto px-gutter transition-all duration-1000 opacity-100 translate-y-0">
+  <div class="text-center mb-16">
+    <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-4">Key Learnings</h2>
+    <p class="text-on-primary/80 font-body-md text-body-md max-w-2xl mx-auto">Reflecting on the design journey and the core principles that guided the solution.</p>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow text-on-surface">
+      <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+        <span class="material-symbols-outlined text-primary">architecture</span>
+      </div>
+      <p class="font-body-md text-body-md leading-relaxed">This project strengthened my understanding of designing information-heavy interfaces.</p>
+    </div>
+    <div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow text-on-surface">
+      <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+        <span class="material-symbols-outlined text-primary">layers</span>
+      </div>
+      <p class="font-body-md text-body-md leading-relaxed">I learned how visual hierarchy, spacing, typography, and consistency can significantly improve the user experience.</p>
+    </div>
+    <div class="p-8 bg-surface-container-lowest rounded-[24px] premium-shadow text-on-surface">
+      <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+        <span class="material-symbols-outlined text-primary">auto_awesome</span>
+      </div>
+      <p class="font-body-md text-body-md leading-relaxed">It also reinforced the importance of simplifying complex information rather than adding unnecessary visual elements.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-outline-variant/30 py-12">
+    <div class="max-w-7xl mx-auto px-gutter text-center">
+        
+    </div>
+</footer>
+<script class="">
+        // Micro-interactions for scrolling and parallax
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry =></script></body></html>

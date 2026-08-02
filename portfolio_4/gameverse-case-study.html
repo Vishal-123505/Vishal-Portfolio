@@ -1,0 +1,354 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head>
+<meta charset="utf-8"><link rel="icon" type="image/png" href="assets/favicon.png">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>GameVerse UI/UX Case Study</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&amp;family=Sora:wght@300;400;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#002e39",
+                        "on-secondary-container": "#ff9e9c",
+                        "tertiary-fixed-dim": "#72d4ef",
+                        "secondary": "#ffb3b0",
+                        "surface": "#1e0f0e",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-container": "#319db6",
+                        "on-background": "#fadcd8",
+                        "on-secondary-fixed": "#410007",
+                        "on-primary-fixed": "#410002",
+                        "surface-container-high": "#372624",
+                        "surface-bright": "#483432",
+                        "on-surface": "#fadcd8",
+                        "inverse-surface": "#fadcd8",
+                        "primary-fixed": "#ffdad6",
+                        "inverse-primary": "#bb171c",
+                        "on-primary": "#690006",
+                        "outline-variant": "#5b403d",
+                        "on-tertiary-fixed-variant": "#004e5d",
+                        "on-primary-fixed-variant": "#93000d",
+                        "background": "#1e0f0e",
+                        "error": "#ffb4ab",
+                        "surface-container-low": "#271716",
+                        "on-tertiary-fixed": "#001f27",
+                        "on-secondary-fixed-variant": "#92001b",
+                        "outline": "#ab8985",
+                        "primary-fixed-dim": "#ffb4ac",
+                        "inverse-on-surface": "#3e2c2a",
+                        "secondary-fixed": "#ffdad8",
+                        "tertiary": "#72d4ef",
+                        "on-tertiary": "#003641",
+                        "on-primary-container": "#5c0005",
+                        "surface-variant": "#43302e",
+                        "surface-dim": "#1e0f0e",
+                        "on-surface-variant": "#e4beb9",
+                        "primary": "#ffb4ac",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#180a09",
+                        "on-secondary": "#680010",
+                        "surface-container-highest": "#43302e",
+                        "on-error": "#690005",
+                        "tertiary-fixed": "#afecff",
+                        "surface-container": "#2c1b1a",
+                        "secondary-container": "#96041d",
+                        "primary-container": "#ff544c",
+                        "secondary-fixed-dim": "#ffb3b0",
+                        "surface-tint": "#ffb4ac"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "case": "24px"
+                    },
+                    "spacing": {
+                        "sm": "12px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "xs": "4px",
+                        "margin": "32px",
+                        "xl": "80px",
+                        "lg": "48px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Sora"],
+                        "headline-lg": ["Rajdhani"],
+                        "label-sm": ["Sora"],
+                        "display-lg": ["Rajdhani"],
+                        "headline-md": ["Rajdhani"],
+                        "body-md": ["Sora"],
+                        "body-lg": ["Sora"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "1.0", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #FFFFFF; color: #1e0f0e; overflow-x: hidden; }
+        .glass-card {
+            background: rgba(30, 15, 14, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(171, 137, 133, 0.1);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .glass-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(171, 137, 133, 0.1);
+            background: rgba(30, 15, 14, 0.05);
+        }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .accent-gradient { background: linear-gradient(135deg, #ff544c 0%, #bb171c 100%); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="antialiased">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-2xl shadow-primary/10"><div class="max-w-7xl mx-auto px-margin h-16 flex items-center justify-between"><button onclick="window.location.href='index.html'" class="group flex items-center gap-2 text-surface font-label-md hover:text-primary-container transition-all duration-300"><span class="material-symbols-outlined transition-transform duration-300 group-hover:-translate-x-1">arrow_back</span><span class="">GO BACK</span></button><div class="font-display-lg text-headline-md italic text-primary-container">GameVerse</div></div></nav>
+<!-- Hero Section -->
+<header class="pt-32 pb-20 px-margin max-w-7xl mx-auto overflow-hidden">
+<div class="grid lg:grid-cols-2 gap-xl items-center">
+<div class="reveal active">
+<h1 class="font-display-lg text-[80px] leading-[0.9] text-primary-container mb-6 italic">GameVerse</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-10">
+                    Designing an immersive gaming dashboard that brings players, games, and communities together.
+                </p>
+<div class="flex flex-wrap gap-md">
+<div class="glass-card p-6 rounded-case flex-1 min-w-[160px]">
+<span class="font-label-sm text-label-sm text-outline uppercase block mb-2">Role</span>
+<span class="font-headline-md text-headline-md text-surface">UI/UX Designer</span>
+</div>
+<div class="glass-card p-6 rounded-case flex-1 min-w-[160px]">
+<span class="font-label-sm text-label-sm text-outline uppercase block mb-2">Tools</span>
+<span class="font-headline-md text-headline-md text-surface">Figma</span>
+</div>
+<div class="glass-card p-6 rounded-case flex-1 min-w-[160px]">
+<span class="font-label-sm text-label-sm text-outline uppercase block mb-2">Project Type</span>
+<span class="font-headline-md text-headline-md text-surface">Dashboard &amp; App UI</span>
+</div>
+</div>
+</div>
+<div class="relative reveal flex justify-center lg:justify-end active">
+<div class="absolute -z-10 w-[120%] h-[120%] bg-primary-container/5 rounded-full blur-3xl"></div>
+<img alt="GameVerse Mobile Mockup" class="w-full max-w-md drop-shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwNC0mxrwFFm7EqR3JOtB4CsfBrfheHez-JlLCRk_tuoBzoEFnkd1BVtEdHYG0fff1eFeJm8OT3JGHDptAe5vR4xUqpZM6bJ1TuxOBKgmK7sCG0yaN1EBdlTI0GA7594e2WpjAzb1BlfiOTK9BIlcMkf6ytg3SVE7PoaYXrkr1A70DXUPb7AETUvPaU9tmKwiRvJZ5oHqsDqCOHKancn6jJWT3WcGE5cIwhP4Ebg4B2L9PVBiEY9axfIDXBMwjhQ2WytwEfTagJIOU">
+</div>
+</div>
+</header>
+<!-- Project Overview -->
+<section class="py-xl bg-surface-container-lowest" id="overview">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="grid lg:grid-cols-2 gap-xl items-start">
+<div class="reveal active">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-6">Project Overview</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">Modern gamers use different apps to discover new games, watch live streams, chat with friends, and manage their profiles. Switching between multiple platforms makes the experience less enjoyable and interrupts user engagement. GameVerse was designed to bring all these activities into one unified interface. The goal was to create a clean, visually engaging dashboard where users can easily explore games, connect with friends, and manage their gaming experience without unnecessary complexity.</p>
+<div class="flex gap-4 items-center p-4 bg-primary-container/5 rounded-xl border-l-4 border-primary-container">
+<span class="material-symbols-outlined text-primary-container">info</span>
+<p class="font-label-md text-label-md">The goal was to blend technical precision with immersive intensity.</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-gutter reveal active">
+<div class="aspect-[9/16] rounded-case bg-surface-variant overflow-hidden shadow-xl mt-12">
+<img class="w-full h-full object-cover" data-alt="A detailed mobile UI screen for a futuristic game dashboard. The interface is dark with primary red accents and glassmorphic panels. It shows a list of active friends and their current game status, utilizing high-contrast typography and subtle inner glows to emphasize depth and premium gaming aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_GYT8pJqUBnV5yvi22OzloQE3TqEvXEI2ecOHrAhGepQ0190WyJhCTHxT12ZOOHlNIlSSDe8pywt58agkGQLyxJx-CwNfUSbN58YXOx5OS6wJlXhzdrJ4aA5UDIkEOeIHdkT5llH4kSbqaxFDUwggLu--i4h2dkJNP7_VBGdR0t03QE36vcM_BL8O_rap0ThvnxRkXW9ryD6qxjB99wlL4bz22z30WD-FdfafyxQ2FccMM1RRiV-CFe4UxI7WcMf_X-XjSYFg9-k6">
+</div>
+<div class="aspect-[9/16] rounded-case bg-surface-variant overflow-hidden shadow-xl">
+<img class="w-full h-full object-cover" data-alt="A premium mobile game store interface. The screen features large game tiles with atmospheric lighting and a dark, translucent theme. Bold red call-to-action buttons are prominent against the deep charcoal background. The layout uses a bento grid style to organize trending games and hot deals, maintaining a clean yet intense visual identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbmIh-nXcB-kbIRZ4-qYa0a1hsfcpyihbA_HDrY7K6yb-UJCrtqkU2xydzhCQP3KymEOQYIi75uzeRGlodS61JOISxfI-GUxgHD-7p3P5dn1SEEiVmwpu5cABpliS1G_j3OJmMfNQv11QQAmjNpE5fnW5B5tZWU1t62YVfpoSfk1gBTwqb1QB2zfpQMpumVRGFiqDiUq_hVedB_bTHWtt8cVjqJzu34Lxaw4BmnAfAhw8aaSh8g_Rc5nExBk5KedBUz1hYy5aQvO61">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Design Challenge -->
+<section class="py-xl max-w-7xl mx-auto px-margin"><div class="text-center mb-16 reveal active">
+<h2 class="font-headline-lg text-headline-lg text-primary-container">Design Challenge</h2>
+<div class="h-1 w-20 accent-gradient mx-auto mt-4 rounded-full"></div>
+</div>
+<div class="max-w-3xl mx-auto text-center mb-12 reveal active">
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+        Designing a gaming dashboard means presenting a large amount of content while keeping the interface simple and easy to navigate.
+    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter mb-12">
+<div class="glass-card p-8 rounded-case reveal active shadow-xl">
+<span class="material-symbols-outlined text-primary-container text-3xl mb-4">dashboard_customize</span>
+<p class="font-label-md text-surface">Organizing multiple gaming features in one interface.</p>
+</div>
+<div class="glass-card p-8 rounded-case reveal active shadow-xl">
+<span class="material-symbols-outlined text-tertiary text-3xl mb-4">explore</span>
+<p class="font-label-md text-surface">Creating a clear navigation system.</p>
+</div>
+<div class="glass-card p-8 rounded-case reveal active shadow-xl">
+<span class="material-symbols-outlined text-primary-container text-3xl mb-4">visibility</span>
+<p class="font-label-md text-surface">Maintaining readability in a dark theme.</p>
+</div>
+<div class="glass-card p-8 rounded-case reveal active shadow-xl">
+<span class="material-symbols-outlined text-secondary-container text-3xl mb-4">auto_awesome</span>
+<p class="font-label-md text-surface">Keeping the interface visually engaging without feeling crowded.</p>
+</div>
+<div class="glass-card p-8 rounded-case reveal active shadow-xl">
+<span class="material-symbols-outlined text-outline text-3xl mb-4">grid_view</span>
+<p class="font-label-md text-surface">Ensuring consistency across all screens.</p>
+</div>
+</div>
+<div class="max-w-3xl mx-auto text-center reveal active">
+<p class="font-body-md text-on-surface-variant italic">
+        The challenge was to design an experience that feels immersive while helping users quickly find the information they need.
+    </p>
+</div></section>
+<!-- Design Objectives -->
+<section class="py-xl bg-surface-container-low/30">
+<div class="max-w-7xl mx-auto px-margin">
+<div class="text-center mb-16 reveal active">
+<h2 class="font-headline-lg text-headline-lg text-primary-container">Design Objectives</h2>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="p-8 border border-outline-variant/20 rounded-case reveal text-center hover:bg-white transition-all active">
+<span class="material-symbols-outlined text-primary-container text-3xl mb-4">navigation</span>
+<h4 class="font-label-md text-label-md text-surface uppercase mb-2">Clean Navigation</h4>
+<p class="font-label-sm text-on-surface-variant">Intuitive tab systems for rapid switching.</p>
+</div>
+<div class="p-8 border border-outline-variant/20 rounded-case reveal text-center hover:bg-white transition-all active">
+<span class="material-symbols-outlined text-tertiary text-3xl mb-4">category</span>
+<h4 class="font-label-md text-label-md text-surface uppercase mb-2">Consistent Components</h4>
+<p class="font-label-sm text-on-surface-variant">Atomic design for platform scalability.</p>
+</div>
+<div class="p-8 border border-outline-variant/20 rounded-case reveal text-center hover:bg-white transition-all active">
+<span class="material-symbols-outlined text-secondary-container text-3xl mb-4">bolt</span>
+<h4 class="font-label-md text-label-md text-surface uppercase mb-2">Immersive Visuals</h4>
+<p class="font-label-sm text-on-surface-variant">Atmospheric gradients and depth.</p>
+</div>
+<div class="p-8 border border-outline-variant/20 rounded-case reveal text-center hover:bg-white transition-all active">
+<span class="material-symbols-outlined text-outline text-3xl mb-4">groups</span>
+<h4 class="font-label-md text-label-md text-surface uppercase mb-2">Community Centric</h4>
+<p class="font-label-sm text-on-surface-variant">Seamless interaction with player pods.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Design Process -->
+<section class="py-xl max-w-7xl mx-auto px-margin overflow-x-auto" id="process">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-16">Design Process</h2>
+<div class="flex justify-between min-w-[1000px] gap-gutter relative">
+<div class="absolute top-1/2 left-0 w-full h-[2px] bg-outline-variant/20 -translate-y-1/2 -z-10"></div>
+<div class="flex flex-col items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-white border-2 border-primary-container flex items-center justify-center font-bold text-primary-container group-hover:bg-primary-container group-hover:text-white transition-all">1</div>
+<span class="font-label-md text-label-md text-surface uppercase">Discovery</span>
+</div>
+<div class="flex flex-col items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-white border-2 border-primary-container flex items-center justify-center font-bold text-primary-container group-hover:bg-primary-container group-hover:text-white transition-all">2</div>
+<span class="font-label-md text-label-md text-surface uppercase">Info Arch</span>
+</div>
+<div class="flex flex-col items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-white border-2 border-primary-container flex items-center justify-center font-bold text-primary-container group-hover:bg-primary-container group-hover:text-white transition-all">3</div>
+<span class="font-label-md text-label-md text-surface uppercase">User Flow</span>
+</div>
+<div class="flex flex-col items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-white border-2 border-primary-container flex items-center justify-center font-bold text-primary-container group-hover:bg-primary-container group-hover:text-white transition-all">4</div>
+<span class="font-label-md text-label-md text-surface uppercase">Wireframing</span>
+</div>
+<div class="flex flex-col items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-white border-2 border-primary-container flex items-center justify-center font-bold text-primary-container group-hover:bg-primary-container group-hover:text-white transition-all">5</div>
+<span class="font-label-md text-label-md text-surface uppercase">Visual Design</span>
+</div>
+<div class="flex flex-col items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-white border-2 border-primary-container flex items-center justify-center font-bold text-primary-container group-hover:bg-primary-container group-hover:text-white transition-all">6</div>
+<span class="font-label-md text-label-md text-surface uppercase">Prototyping</span>
+</div>
+</div>
+</section>
+<!-- Design Decisions -->
+<section class="py-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-margin">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-12 reveal active">Design Decisions</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-md">
+<div class="glass-card p-6 rounded-case reveal flex flex-col justify-between h-full active"><div class=""><span class="text-xs font-bold text-primary-container opacity-50 mb-4 block">01</span><h5 class="font-headline-md text-surface mb-4">Dark Theme</h5></div><p class="font-label-sm text-on-surface-variant">A dark interface creates an immersive experience while reducing eye strain during long usage sessions.</p></div>
+<div class="glass-card p-6 rounded-case reveal flex flex-col justify-between h-full active"><div class=""><span class="text-xs font-bold text-primary-container opacity-50 mb-4 block">02</span><h5 class="font-headline-md text-surface mb-4">Visual Hierarchy</h5></div><p class="font-label-sm text-on-surface-variant">Important actions and featured content are highlighted using typography, spacing, and contrast to help users scan information quickly.</p></div>
+<div class="glass-card p-6 rounded-case reveal flex flex-col justify-between h-full active"><div class=""><span class="text-xs font-bold text-primary-container opacity-50 mb-4 block">03</span><h5 class="font-headline-md text-surface mb-4">Consistent Navigation</h5></div><p class="font-label-sm text-on-surface-variant">The navigation system remains consistent across all screens, making it easier for users to understand where they are within the application.</p></div>
+<div class="glass-card p-6 rounded-case reveal flex flex-col justify-between h-full active"><div class=""><span class="text-xs font-bold text-primary-container opacity-50 mb-4 block">04</span><h5 class="font-headline-md text-surface mb-4">Card-Based Layout</h5></div><p class="font-label-sm text-on-surface-variant">Games, live streams, achievements, and recommendations are displayed using reusable card components to improve organization and maintain consistency.</p></div>
+<div class="glass-card p-6 rounded-case reveal flex flex-col justify-between h-full active"><div class=""><span class="text-xs font-bold text-primary-container opacity-50 mb-4 block">05</span><h5 class="font-headline-md text-surface mb-4">Accent Colors</h5></div><p class="font-label-sm text-on-surface-variant">Red is used to highlight primary actions and active states, while cyan is used for secondary highlights. Neutral tones balance the interface and keep attention focused on important content.</p></div>
+</div>
+</div>
+</section>
+<!-- Design System Section -->
+<section class="py-xl max-w-7xl mx-auto px-margin" id="design-system"><h2 class="font-headline-lg text-headline-lg text-primary-container mb-12 reveal active">Design System</h2><div class="grid lg:grid-cols-2 gap-xl"><div class="space-y-12 reveal active"><div class="border-b border-outline-variant/30 pb-8"><span class="font-label-sm text-outline uppercase block mb-6">Color Palette</span><div class="rounded-case overflow-hidden shadow-xl border border-outline-variant/20"><img alt="GameVerse Design System Visual Reference" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj_6URS2ItE8PsLeh8bTnIr8Xt7ekfcd4zVf9TuJBe6j_rjavHN8TudV7T97pAJVurA16Rd2WLj2t4C0v3RU2-DaU8ip_vzNyVlFjH5QhtVfOaXSwapvLPLrjHj6dFcCBzLS78JUTxUYqAJT4H8LWi4OUYB4U5hobJXfMJGX3NztueeFX1OYgBG_2ezy2Dr7EdEWpH9yzS72o3lYwnvwbW5zGk9TWM5AuFLIgGJbqEXt8zdvKf_Od3fjezzlVAMSx_JoIVcIY6aPtk"></div></div><div class="pt-4"><span class="font-label-sm text-outline uppercase block mb-6">Core Components</span><div class="flex flex-col gap-md"><div class="flex gap-4"><button class="bg-primary-container text-on-primary-container px-8 py-3 rounded-xl font-label-md uppercase tracking-widest">Primary Button</button><button class="border border-outline px-8 py-3 rounded-xl font-label-md uppercase tracking-widest hover:bg-surface-container-low">Outlined</button></div><div class="relative max-w-sm"><input class="w-full bg-surface-container-low border-b border-outline focus:border-primary-container text-surface p-3 pr-10 focus:ring-0 outline-none" placeholder="Search Games..." type="text"><span class="material-symbols-outlined absolute right-3 top-3 text-outline">search</span></div></div></div></div><div class="space-y-12 reveal active"><div class="border-b border-outline-variant/30 pb-8"><span class="font-label-sm text-outline uppercase block mb-6">Typography: Rajdhani</span><div class="space-y-6"><div class="flex items-baseline gap-4"><span class="text-[56px] font-bold text-surface leading-none">Aa</span><div class="flex-1"><p class="font-label-sm text-outline uppercase">Display</p><p class="font-body-md text-on-surface-variant">56px / Bold</p></div></div><div class="flex items-baseline gap-4"><span class="text-[48px] font-bold text-surface leading-none">Aa</span><div class="flex-1"><p class="font-label-sm text-outline uppercase">Heading 1</p><p class="font-body-md text-on-surface-variant">48px / Bold</p></div></div><div class="flex items-baseline gap-4"><span class="text-[36px] font-semibold text-surface leading-none">Aa</span><div class="flex-1"><p class="font-label-sm text-outline uppercase">Heading 2</p><p class="font-body-md text-on-surface-variant">36px / SemiBold</p></div></div><div class="flex items-baseline gap-4"><span class="text-[28px] font-semibold text-surface leading-none">Aa</span><div class="flex-1"><p class="font-label-sm text-outline uppercase">Heading 3</p><p class="font-body-md text-on-surface-variant">28px / SemiBold</p></div></div><div class="flex items-baseline gap-4"><span class="text-[24px] font-medium text-surface leading-none">Aa</span><div class="flex-1"><p class="font-label-sm text-outline uppercase">Heading 4</p><p class="font-body-md text-on-surface-variant">24px / Medium</p></div></div></div></div><div><span class="font-label-sm text-outline uppercase block mb-6">Typography: Sora</span><div class="space-y-4"><p class="font-body-lg text-surface">The quick brown fox jumps over the lazy dog.</p><p class="font-body-md text-on-surface-variant">Body Text - 16px / Regular. Designed for maximum readability in high-intensity gaming environments.</p></div></div></div></div></section>
+<!-- Final UI Showcase Gallery -->
+<!-- Challenges & Learning -->
+<!-- Final Outcome -->
+<section class="py-xl max-w-7xl mx-auto px-margin" id="challenges-iterations">
+<div class="text-center mb-16 reveal active">
+<h2 class="font-headline-lg text-headline-lg text-primary-container">Challenges &amp; Iterations</h2>
+<div class="h-1 w-20 accent-gradient mx-auto mt-4 rounded-full"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-xl items-center">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter reveal active col-span-2">
+<div class="glass-card p-8 rounded-case border-l-4 border-primary-container flex flex-col h-full">
+<h4 class="font-headline-md text-surface mb-4">The Challenge</h4>
+<p class="font-body-md text-on-surface-variant leading-relaxed flex-1">
+                    One of the biggest challenges was balancing a large amount of content without making the interface feel overwhelming.
+                </p>
+</div>
+<div class="glass-card p-8 rounded-case border-l-4 border-tertiary flex flex-col h-full">
+<h4 class="font-headline-md text-surface mb-4">The Solution</h4>
+<p class="font-body-md text-on-surface-variant leading-relaxed flex-1">
+                    To solve this, I used a structured grid system, clear spacing, and reusable components to organize information effectively. Several layout iterations helped refine the hierarchy and improve usability before arriving at the final design.
+                </p>
+</div>
+</div>
+
+</div>
+</section><section class="py-xl bg-primary-container text-on-primary-container"><div class="max-w-7xl mx-auto px-margin reveal active">
+<h2 class="font-display-lg text-[64px] mb-12 italic text-center">Key Learnings</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-white/10 backdrop-blur-xl p-8 rounded-case border border-white/20 flex flex-col gap-4">
+<span class="material-symbols-outlined text-white text-3xl">architecture</span>
+<p class="font-body-md text-white">This project strengthened my understanding of designing content-rich interfaces while maintaining clarity and consistency.</p>
+</div>
+<div class="bg-white/10 backdrop-blur-xl p-8 rounded-case border border-white/20 flex flex-col gap-4">
+<span class="material-symbols-outlined text-white text-3xl">auto_awesome_motion</span>
+<p class="font-body-md text-white">I learned how thoughtful spacing, typography, component systems, and navigation patterns work together to improve the overall user experience.</p>
+</div>
+<div class="bg-white/10 backdrop-blur-xl p-8 rounded-case border border-white/20 flex flex-col gap-4">
+<span class="material-symbols-outlined text-white text-3xl">visibility</span>
+<p class="font-body-md text-white">The project also reinforced the importance of designing interfaces that are both visually engaging and easy to use.</p>
+</div>
+</div>
+</div></section>
+<!-- Footer -->
+<script>
+        // Simple Intersection Observer for reveal animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+
+
+
+
+
+
+</body></html>
